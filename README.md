@@ -1,3 +1,6 @@
+<img width="411" height="306" alt="image" src="https://github.com/user-attachments/assets/e9439fda-1cd7-41ef-8b3b-c99d27106e16" />
+
+
 **Project Summary:** Sales & Inventory Optimisation for TimberCrest Furnishings
 
 As a Data Scientist anlaysed relational sales database (Product, Orders, Customer) to address inefficiencies in inventory management and marketing performance. The project focused on uncovering product-level trends, customer behaviour, and regional ordering patterns using advanced SQL techniques. By integrating data across multiple tables, the analysis identified performance gaps, demand imbalances, and revenue opportunities, enabling more informed and strategic decision-making.
